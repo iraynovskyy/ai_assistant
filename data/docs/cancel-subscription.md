@@ -1,3 +1,3 @@
-# Отключение автопродления
+# Cancel Automatic Renewal
 
-Чтобы прекратить автоматические списания за подписку, откройте «Оплата» → «Подписка» → «Отключить автопродление». Доступ к оплаченным возможностям сохранится до конца текущего периода. Отмена автопродления не удаляет аккаунт и проекты.
+To stop automatic subscription charges, open “Billing” → “Subscription” → “Turn off automatic renewal.” Access to paid features will remain available until the end of the current period. Turning off automatic renewal does not delete the account or projects.

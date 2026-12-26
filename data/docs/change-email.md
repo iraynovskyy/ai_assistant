@@ -1,3 +1,3 @@
-# Изменение email
+# Change Email
 
-Чтобы изменить адрес электронной почты, откройте «Настройки аккаунта» → «Безопасность» → «Изменить email». Подтвердите изменение по ссылке, отправленной на новый адрес. Если доступа к аккаунту нет, обратитесь в поддержку.
+To change your email address, open “Account Settings” → “Security” → “Change email.” Confirm the change using the link sent to the new address. If you cannot access the account, contact support.
