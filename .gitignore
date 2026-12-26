@@ -1,2 +1,6 @@
-﻿/ai_assistant-master-makedonsky/
-/.ai_assistant-master-makedonsky/
+﻿/ai_assistant-master-mako/
+/.ai_assistant-master-mako/
+/ai_assistant-master-*/
+/.ai_assistant-master-*/
+/.idea/
+/.venv/
